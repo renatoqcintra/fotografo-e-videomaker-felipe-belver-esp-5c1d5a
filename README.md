@@ -1,2 +1,11 @@
-# fotografo-e-videomaker-felipe-belver-esp-5c1d5a
-Fotógrafo em  — site oficial
+# Fotografo e Videomaker Felipe Belver | Especializado em Eventos
+
+Site gerado com dados publicos do Google Maps. Layout: Comércio local.
+
+## Estrutura
+
+- `index.html` — pagina do site
+- `vercel.json` — config de URLs limpas (sem `.html`)
+- `assets/` — fotos publicas do Google Maps usadas no site
+
+Qualquer commit na branch `main` dispara um novo deploy na Vercel.
